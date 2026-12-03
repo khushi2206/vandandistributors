@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { CTASection } from "@/components/CTASection";
 
 export const metadata: Metadata = {
-  title: "Other Products",
+  title: "Diagnostic Imaging Consumables",
   description: "Barium preparations, injector accessories, ultrasound gel, ECG paper, endoscopy rolls, and radiology consumables.",
   alternates: { canonical: "/products/other-products" },
 };

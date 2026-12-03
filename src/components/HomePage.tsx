@@ -49,12 +49,12 @@ const partnerStats = [
   { value: "2007", label: "Operating Since" },
   { value: "MIPS", label: "Per-print model" },
   { value: "MRI / CT / X-Ray", label: "Workflow coverage" },
-  { value: "Pan India", label: "Supply support" },
+  { value: "Visnagar", label: "Business location" },
 ];
 
 const trustBadges = [
   { icon: Clock, label: "Since 2007", sub: "Operating from Visnagar" },
-  { icon: MapPin, label: "Pan India support", sub: "Hospitals & centres" },
+  { icon: MapPin, label: "Based in Visnagar", sub: "Gujarat" },
   { icon: Award, label: "MIPS model", sub: "Pay per print" },
   { icon: ShieldCheck, label: "Radiology focus", sub: "Films & contrast" },
 ];

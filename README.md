@@ -58,4 +58,4 @@ npm run sync:assets
 
 Connect this repo to Vercel — Next.js is auto-detected at the repo root. No custom output directory needed.
 
-Optional env var: `NEXT_PUBLIC_SITE_URL` = your production URL.
+Set `NEXT_PUBLIC_SITE_URL=https://vandandistributors.vercel.app` for the current production domain. Update it when moving to a custom domain.

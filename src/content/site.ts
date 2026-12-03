@@ -3,9 +3,9 @@ export const site = {
     name: "Vandan Distributors",
     shortName: "Vandan Distributors",
     tagline: "Radiology & Imaging Solutions",
-    title: "Vandan Distributors | Radiology & Diagnostic Supplies",
+    title: "Vandan Distributors | Radiology Supplies in Visnagar, Gujarat",
     description:
-      "Vandan Distributors provides contrast media, X-ray films, medical imaging solutions (MIPS), and diagnostic consumables for hospitals and diagnostic centres across India.",
+      "Vandan Distributors, based in Visnagar, Gujarat, offers contrast media, X-ray films, medical imaging print solutions (MIPS), and diagnostic consumables. Contact us to confirm product and service availability for your location.",
     logo: "/images/brand/logo.png",
     ogImage: "/images/brand/logo.png",
     phone: "+91 94284 60003",
@@ -44,7 +44,7 @@ export const site = {
     eyebrow: "Medical Imaging Solutions (MIPS)",
     headline: "Precision radiology supplies for accurate diagnostics.",
     lede:
-      "Contrast media, diagnostic films, and MIPS for hospitals and diagnostic centres across India. Operating since 2007 — no capital expense on the per-print model.",
+      "Contrast media, diagnostic films, and medical imaging print solutions (MIPS) from Vandan Distributors in Visnagar, Gujarat. Operating since 2007. Contact us to confirm availability for your location.",
     ctaPrimary: "Request a Quote",
     ctaSecondary: "Explore Products",
   },
@@ -71,20 +71,20 @@ export const site = {
       body: "Contrast media, diagnostic films, manual X-ray films, and a complete catalogue of radiology consumables under Vandan Distributors guidance.",
     },
     {
-      title: "Pan India Reach",
-      body: "Pan India distribution with responsive technical and commercial support.",
+      title: "Location-based Enquiries",
+      body: "Contact our Visnagar team to confirm product availability and support for your location.",
     },
   ],
 
   metrics: [
     { value: "2007", label: "Operating Since" },
     { value: "Per print", label: "Billing model" },
-    { value: "Gujarat", label: "Gujarat served" },
+    { value: "Visnagar", label: "Business location" },
   ],
 
   about: {
     overview:
-      "Vandan Distributors is a specialist radiology and diagnostic supplies company focused on contrast media, X-ray films, medical imaging solutions, and hospital consumables. Operating Since 2007, we have partnered with healthcare facilities across India to reduce imaging costs while improving output quality.",
+      "Vandan Distributors is a radiology and diagnostic supplies company based in Visnagar, Gujarat, focused on contrast media, X-ray films, medical imaging print solutions, and hospital consumables. Operating since 2007, the company helps healthcare facilities with imaging products and workflows.",
     mission:
       "To deliver reliable, cost-effective medical imaging solutions that help clinicians make accurate diagnoses without capital burden on healthcare providers.",
     vision:

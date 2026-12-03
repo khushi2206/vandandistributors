@@ -5,20 +5,19 @@ import {
   mipsOverview,
   printingSolutions,
   mipsIncludes,
-  coverageRegions,
   officeLocations,
 } from "@/content/printing-solutions";
 import { PageShell } from "@/components/PageShell";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CTASection } from "@/components/CTASection";
-import { FadeIn, StaggerGrid, StaggerItem } from "@/components/FadeIn";
+import { FadeIn } from "@/components/FadeIn";
 import { EnquireButton } from "@/components/EnquireButton";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "Solutions",
+  title: "Medical Imaging Print Solutions (MIPS)",
   description: "Medical Imaging Print Solutions (MIPS) - MRI, CT, Ultrasound, X-Ray, and PET-CT printing with per-print billing and zero capex.",
   alternates: { canonical: "/products/printing-solutions" },
 };
@@ -127,19 +126,12 @@ export default function PrintingSolutionsPage() {
       {/* Coverage */}
       <section className="medical-section">
         <SectionHeading
-          title="Pan India customer base"
-          description="Serving healthcare facilities across Gujarat with our office in Visnagar."
+          title="Based in Visnagar, Gujarat"
+          description="Contact Vandan Distributors to discuss MIPS requirements and confirm service availability for your location."
         />
-        <StaggerGrid className="coverage-grid">
-          {coverageRegions.map((region) => (
-            <StaggerItem key={region}>
-              <span className="coverage-chip">{region}</span>
-            </StaggerItem>
-          ))}
-        </StaggerGrid>
         <FadeIn delay={0.2}>
           <div className="office-locations">
-            <strong>Vandan Distributors Offices:</strong>
+            <strong>Business location:</strong>
             {officeLocations.map((city) => (
               <Badge key={city} variant="secondary">
                 {city}

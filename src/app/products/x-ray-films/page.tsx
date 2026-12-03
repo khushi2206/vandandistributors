@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata: Metadata = {
-  title: "X-Ray Films",
+  title: "X-Ray & Dry Imaging Films",
   description: "Dry imaging films and manual X-ray films for laser imagers, thermal imagers, and conventional processing.",
   alternates: { canonical: "/products/x-ray-films" },
 };
@@ -29,7 +29,7 @@ export default function XRayFilmsPage() {
       <section className="medical-section">
         <SectionHeading
           title="Dry Imaging Films"
-          description="Diagnostic-grade films in all standard sizes - available for immediate Pan India supply."
+          description="Diagnostic films in listed sizes and variants. Contact us to confirm current stock and availability for your location."
         />
         <div className="product-grid">
           {dryFilmProducts.map((film) => (

@@ -114,6 +114,4 @@ export const mipsIncludes = [
   { label: "Per-Print Billing", detail: "No capital expense, pay as you print" },
 ];
 
-export const coverageRegions = ["Gujarat"];
-
 export const officeLocations = ["Visnagar"];

@@ -29,7 +29,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "clinic-karnataka",
     quote:
-      "We switched to Vandan Distributors for X-ray films and consumables after comparing multiple suppliers. Film quality is diagnostic-grade and deliveries reach us on time across Karnataka.",
+      "We switched to Vandan Distributors for X-ray films and consumables after comparing multiple suppliers. Film quality is diagnostic-grade, and the team supports our procurement needs.",
     author: "Ms. Priya Nair",
     role: "Centre Administrator",
     facility: "Diagnostic Imaging Clinic",
@@ -38,7 +38,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "nuclear-medicine-delhi",
     quote:
-      "Their guidance on contrast selection and film compatibility saved us rework and repeat orders. A dependable Pan India supplier for radiology departments.",
+      "Their guidance on contrast selection and film compatibility saved us rework and repeat orders. A dependable supplier for radiology departments.",
     author: "Dr. A. Sharma",
     role: "Nuclear Medicine Consultant",
     facility: "PET-CT Centre",
@@ -50,7 +50,7 @@ export const testimonials: Testimonial[] = [
       "Established in 2007 with quality-tested pharmaceutical and imaging products, Vandan Distributors is recognised as a trusted supplier for hospitals and diagnostic chains.",
     author: "Verified Business Partner",
     role: "Healthcare Buyer",
-    facility: "Pan India",
+    facility: "Healthcare buyer",
     modality: "Radiology supplies & MIPS",
   },
 ];

@@ -16,7 +16,7 @@ import { StaggerGrid, StaggerItem } from "@/components/FadeIn";
 const highlights = [
   { value: "2007", label: "Operating Since" },
   { value: "5+", label: "Imager categories" },
-  { value: "Pan India", label: "Clinic and hospital supply" },
+  { value: "Visnagar", label: "Business location" },
 ];
 
 const features: {
@@ -36,7 +36,7 @@ const features: {
     icon: Truck,
     label: "Fast Delivery",
     description:
-      "Responsive Pan India dispatch so radiology teams receive film stock before imaging schedules slip.",
+      "Contact our Visnagar team to confirm dispatch options and product availability for your location.",
     tag: "Quick turnaround",
   },
   {
@@ -64,7 +64,7 @@ const features: {
     icon: Building2,
     label: "Trusted by Clinics",
     description:
-      "Trusted by hospitals, standalone diagnostic labs, and radiology departments across India.",
+      "Focused on the product needs of hospitals, diagnostic labs, and radiology departments.",
     tag: "Proven partner",
   },
 ];

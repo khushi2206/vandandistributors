@@ -22,7 +22,7 @@ const outfit = Outfit({
   variable: "--font-outfit",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vandandistributors.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vandandistributors.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -72,7 +72,7 @@ export const viewport: Viewport = {
 
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "MedicalBusiness"],
+  "@type": "LocalBusiness",
   "@id": siteUrl,
   name: site.brand.name,
   description: site.brand.description,
@@ -98,10 +98,6 @@ const jsonLd = {
     },
   ],
   image: siteUrl + site.brand.logo,
-  areaServed: {
-    "@type": "Country",
-    name: "India",
-  },
   sameAs: [site.brand.mapsLink],
 };
 
